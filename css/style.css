@@ -1,0 +1,28 @@
+/* ==========================================
+   CATEGORY BUTTONS (PRODUCTION FIX)
+========================================== */
+
+.category-btn {
+  /* Ensure consistent transitions */
+  transition: all 0.25s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Hover only applies when NOT active */
+.category-btn:not(.active):hover {
+  background-color: rgba(227, 222, 195, 0.3) !important;
+  cursor: pointer;
+}
+
+/* Active State */
+.category-btn.active {
+  background-color: #1E2022 !important; /* luxury-charcoal */
+  color: white !important;
+  border-color: transparent !important;
+}
+
+/* Active Badge Style */
+.category-btn.active span:last-child {
+  background-color: #C59B27 !important; /* luxury-gold */
+  color: #1E2022 !important;
+}

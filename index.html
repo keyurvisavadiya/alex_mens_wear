@@ -1,0 +1,1036 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ALEX MENS WEAR| Premium T-Shirts, Shirts & Jeans Shop</title>
+
+    <!-- ========================================== -->
+    <!-- MODULE 1: EXTERNAL DEPENDENCIES & FONTS    -->
+    <!-- ========================================== -->
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              luxury: {
+                gold: "#C59B27",
+                goldHover: "#A37E1C",
+                charcoal: "#1E2022",
+                charcoalLight: "#2F3235",
+                cream: "#FAF8F5",
+                sand: "#E3DEC3",
+                sage: "#7C8A69",
+              },
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', "Georgia", "serif"],
+              sans: ["Inter", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <!-- Google Fonts: Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- ========================================== -->
+    <!-- MODULE 2: CUSTOM CSS STYLE SHEET BLOCK    -->
+    <!-- ========================================== -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body
+    class="bg-luxury-cream text-luxury-charcoal font-sans antialiased min-h-screen flex flex-col justify-between"
+  >
+    <!-- ========================================== -->
+    <!-- MODULE 3: HTML LAYOUT COMPONENTS          -->
+    <!-- ========================================== -->
+
+    <!-- Toast Notification Container -->
+    <div
+      id="toast-container"
+      class="fixed bottom-5 right-5 z-[100] flex flex-col gap-3 pointer-events-none"
+    ></div>
+
+    <!-- Floating Help Widgets -->
+    <div class="fixed bottom-5 left-5 z-50 flex flex-col gap-2.5">
+      <!-- Floating WhatsApp Widget -->
+      <a
+        href="https://wa.me/919876543210?text=Hello%20ALEX%20Clothing!%20I%20saw%20your%20clothes%20catalog%20online%20and%20had%20some%20questions."
+        target="_blank"
+        class="bg-[#25D366] text-white px-4 py-3 rounded-full shadow-2xl flex items-center gap-2 hover:bg-[#20ba5a] transition-all duration-300 font-semibold text-xs tracking-wider uppercase hover:scale-105"
+        title="Chat with us on WhatsApp"
+      >
+        <i class="fa-brands fa-whatsapp text-lg"></i>
+        <span>Chat on WhatsApp</span>
+      </a>
+      <!-- Floating Instagram Widget -->
+      <a
+        href="https://instagram.com"
+        target="_blank"
+        class="bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] text-white p-3 rounded-full shadow-2xl flex items-center justify-center hover:opacity-90 transition-all duration-300 hover:scale-105 w-11 h-11"
+        title="Follow us on Instagram"
+      >
+        <i class="fa-brands fa-instagram text-xl"></i>
+      </a>
+    </div>
+
+    <!-- Announcement Bar -->
+    <div
+      class="bg-luxury-charcoal text-white text-xs tracking-wider py-2.5 px-4 text-center border-b border-luxury-gold/20 flex items-center justify-center gap-2"
+    >
+      <span
+        >New Summer Cotton Stock Now in Store! Visit us in Bengaluru
+        today.</span
+      >
+      <span
+        class="inline-block w-2 h-2 rounded-full bg-luxury-gold animate-pulse"
+      ></span>
+    </div>
+
+    <!-- Main Header -->
+    <header
+      class="sticky top-0 z-40 bg-luxury-cream/95 backdrop-blur-md border-b border-luxury-sand/40 transition-all duration-300"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          <!-- Mobile Menu Button -->
+          <button
+            id="mobile-menu-btn"
+            class="p-2 -ml-2 text-luxury-charcoal hover:text-luxury-gold focus:outline-none md:hidden"
+            aria-label="Toggle Menu"
+          >
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+
+          <!-- Brand Identity -->
+          <div class="flex-1 md:flex-none text-center md:text-left">
+            <a href="#" class="inline-block group">
+              <h1
+                class="font-serif text-2xl sm:text-3xl font-bold tracking-wider text-luxury-charcoal transition-colors group-hover:text-luxury-gold"
+              >
+                ALEX MENS WEAR
+              </h1>
+              <span
+                class="block text-[9px] tracking-[0.2em] text-center uppercase text-luxury-gold/80 group-hover:text-luxury-charcoal transition-colors"
+              >
+                Premium Everyday Casuals
+              </span>
+            </a>
+          </div>
+
+          <!-- Desktop Navigation Menu -->
+          <nav class="hidden md:flex space-x-8 lg:space-x-12">
+            <a
+              href="#collection"
+              class="text-xs font-semibold tracking-wider uppercase hover:text-luxury-gold transition-colors py-2 relative group"
+            >
+              Browse Clothes
+              <span
+                class="absolute bottom-0 left-0 w-0 h-0.5 bg-luxury-gold transition-all duration-300 group-hover:w-full"
+              ></span>
+            </a>
+            <a
+              href="#quality-promise"
+              class="text-xs font-semibold tracking-wider uppercase hover:text-luxury-gold transition-colors py-2 relative group"
+            >
+              Our Quality
+              <span
+                class="absolute bottom-0 left-0 w-0 h-0.5 bg-luxury-gold transition-all duration-300 group-hover:w-full"
+              ></span>
+            </a>
+            <a
+              href="#store-locator"
+              class="text-xs font-semibold tracking-wider uppercase hover:text-luxury-gold transition-colors py-2 relative group"
+            >
+              Visit Our Shop
+              <span
+                class="absolute bottom-0 left-0 w-0 h-0.5 bg-luxury-gold transition-all duration-300 group-hover:w-full"
+              ></span>
+            </a>
+          </nav>
+
+          <!-- Actions Panel -->
+          <div class="flex items-center gap-4">
+            <!-- Search Trigger -->
+            <button
+              id="search-toggle-btn"
+              class="p-2.5 text-luxury-charcoal hover:text-luxury-gold transition-colors focus:outline-none"
+              aria-label="Search"
+            >
+              <i class="fa-solid fa-magnifying-glass text-lg"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hidden Interactive Search Dropdown -->
+      <div
+        id="inline-search-bar"
+        class="hidden border-t border-luxury-sand/30 bg-luxury-cream/98 py-4 px-6 transition-all duration-300"
+      >
+        <div class="max-w-4xl mx-auto flex items-center gap-3">
+          <i
+            class="fa-solid fa-magnifying-glass text-luxury-charcoal/50 text-lg"
+          ></i>
+          <input
+            type="text"
+            id="catalog-search-input"
+            placeholder="Search clothes (try: t-shirt, cotton, jeans, casual shirt, black)..."
+            class="w-full bg-transparent border-none text-luxury-charcoal placeholder-luxury-charcoal/40 text-base focus:outline-none focus:ring-0"
+          />
+          <button
+            id="search-clear-btn"
+            class="p-2 text-luxury-charcoal/50 hover:text-luxury-charcoal"
+          >
+            <i class="fa-solid fa-xmark text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Sidebar Menu -->
+    <div
+      id="mobile-sidebar"
+      class="fixed inset-y-0 left-0 z-50 w-full max-w-xs bg-luxury-cream border-r border-luxury-sand shadow-2xl transform -translate-x-full transition-transform duration-300 ease-in-out"
+    >
+      <div
+        class="flex items-center justify-between h-20 px-6 border-b border-luxury-sand/40"
+      >
+        <span
+          class="font-serif text-xl font-bold tracking-wider text-luxury-charcoal"
+          >ALEX MENS WEAR</span
+        >
+        <button
+          id="mobile-menu-close"
+          class="p-2 text-luxury-charcoal hover:text-luxury-gold focus:outline-none"
+        >
+          <i class="fa-solid fa-xmark text-xl"></i>
+        </button>
+      </div>
+      <div class="px-4 py-6 space-y-4">
+        <a
+          href="#collection"
+          class="block px-4 py-3 text-sm font-medium tracking-wider uppercase hover:bg-luxury-sand/20 hover:text-luxury-gold rounded-lg transition-all mobile-nav-link"
+        >
+          Browse Clothes
+        </a>
+        <a
+          href="#quality-promise"
+          class="block px-4 py-3 text-sm font-medium tracking-wider uppercase hover:bg-luxury-sand/20 hover:text-luxury-gold rounded-lg transition-all mobile-nav-link"
+        >
+          Our Quality Promise
+        </a>
+        <a
+          href="#store-locator"
+          class="block px-4 py-3 text-sm font-medium tracking-wider uppercase hover:bg-luxury-sand/20 hover:text-luxury-gold rounded-lg transition-all mobile-nav-link"
+        >
+          Visit Our Shop
+        </a>
+
+        <div class="pt-6 border-t border-luxury-sand/40 space-y-3 px-4">
+          <p
+            class="text-xs tracking-wider text-luxury-charcoal/60 uppercase font-bold"
+          >
+            Contact Our Team
+          </p>
+          <a
+            href="https://wa.me/919876543210"
+            target="_blank"
+            class="flex items-center gap-3 text-sm text-green-600 hover:text-green-700 font-semibold"
+          >
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            <span>WhatsApp Chat</span>
+          </a>
+          <a
+            href="https://instagram.com"
+            target="_blank"
+            class="flex items-center gap-3 text-sm text-[#ee2a7b] hover:opacity-80 font-semibold"
+          >
+            <i class="fa-brands fa-instagram text-base"></i>
+            <span>Instagram Profile</span>
+          </a>
+          <div
+            class="flex items-center gap-3 text-sm text-luxury-charcoal/80 pt-2"
+          >
+            <i class="fa-solid fa-location-dot text-xs"></i>
+            <span>Indiranagar, Bengaluru</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="sidebar-backdrop"
+      class="fixed inset-0 z-40 bg-luxury-charcoal/50 backdrop-blur-sm hidden transition-opacity duration-300"
+    ></div>
+
+    <main class="flex-grow">
+      <!-- Hero Section -->
+      <section
+        class="relative bg-luxury-charcoal min-h-[70vh] flex items-center overflow-hidden"
+      >
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-luxury-charcoal via-luxury-charcoal/85 to-transparent z-10"
+        ></div>
+        <div
+          class="absolute inset-0 z-0 opacity-40 transform scale-105 hover:scale-100 transition-transform duration-[8000ms]"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?q=80&w=2070&auto=format&fit=crop"
+            alt="Men's Casual Wear Collection"
+            class="w-full h-full object-cover object-center"
+            onerror="
+              this.src =
+                'https://placehold.co/1920x1080/1A1A1A/D4AF37?text=Everyday+Wear'
+            "
+          />
+        </div>
+
+        <div
+          class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-white w-full"
+        >
+          <div class="max-w-3xl space-y-6">
+            <div
+              class="inline-flex items-center gap-2.5 px-4 py-1.5 border border-luxury-gold/30 bg-luxury-gold/10 rounded-full"
+            >
+              <span
+                class="w-2 h-2 rounded-full bg-luxury-gold animate-pulse"
+              ></span>
+              <span
+                class="text-[10px] font-bold tracking-widest uppercase text-luxury-gold"
+                >Summer Special Fits</span
+              >
+            </div>
+
+            <h2
+              class="font-serif text-4xl sm:text-6xl font-bold tracking-normal leading-tight text-luxury-cream"
+            >
+              Simple Styles. <br /><span
+                class="text-luxury-gold italic font-normal"
+                >Superb Quality.</span
+              >
+            </h2>
+
+            <p
+              class="text-base sm:text-lg text-luxury-cream/80 max-w-xl font-light leading-relaxed"
+            >
+              Say goodbye to cheap fabrics that lose color in one wash. Look
+              great in our everyday T-shirts, soft shirts, and comfortable
+              stretch-fit jeans. Take a look at our current catalog below, save
+              your favorite designs, and come to our Indiranagar shop to try
+              them on!
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 pt-2">
+              <a
+                href="#collection"
+                class="inline-flex items-center justify-center px-6 py-3.5 bg-luxury-gold hover:bg-luxury-goldHover text-luxury-charcoal text-xs font-bold tracking-wider uppercase transition-all duration-300 rounded shadow-lg hover:-translate-y-0.5"
+              >
+                Browse Our Catalog <i class="fa-solid fa-arrow-down ml-2.5"></i>
+              </a>
+              <a
+                href="https://wa.me/919876543210"
+                target="_blank"
+                class="inline-flex items-center justify-center px-6 py-3.5 border border-[#25D366] text-[#25D366] hover:bg-[#25D366] hover:text-white text-xs font-bold tracking-wider uppercase transition-all duration-300 rounded"
+              >
+                <i class="fa-brands fa-whatsapp mr-2"></i> Ask Questions on
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust Indicators Section -->
+      <section class="bg-luxury-cream border-y border-luxury-sand/30 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div class="space-y-3">
+              <div
+                class="inline-flex items-center justify-center w-12 h-12 bg-luxury-sand/20 rounded-full text-luxury-gold"
+              >
+                <i class="fa-solid fa-shirt text-lg"></i>
+              </div>
+              <h4 class="font-serif text-base font-bold tracking-wider">
+                100% Pure Cotton
+              </h4>
+              <p
+                class="text-xs text-luxury-charcoal/70 leading-relaxed max-w-xs mx-auto"
+              >
+                We use premium long-lasting cotton that stays soft and feels
+                cool in hot weather.
+              </p>
+            </div>
+            <div
+              class="space-y-3 border-y md:border-y-0 md:border-x border-luxury-sand/40 py-6 md:py-0"
+            >
+              <div
+                class="inline-flex items-center justify-center w-12 h-12 bg-luxury-sand/20 rounded-full text-luxury-gold"
+              >
+                <i class="fa-solid fa-scissors text-lg"></i>
+              </div>
+              <h4 class="font-serif text-base font-bold tracking-wider">
+                Perfect Fits
+              </h4>
+              <p
+                class="text-xs text-luxury-charcoal/70 leading-relaxed max-w-xs mx-auto"
+              >
+                Sized perfectly for body types. Not too tight, not too loose.
+                Just right.
+              </p>
+            </div>
+            <div class="space-y-3">
+              <div
+                class="inline-flex items-center justify-center w-12 h-12 bg-luxury-sand/20 rounded-full text-luxury-gold"
+              >
+                <i class="fa-solid fa-shop text-lg"></i>
+              </div>
+              <h4 class="font-serif text-base font-bold tracking-wider">
+                Try Before You Buy
+              </h4>
+              <p
+                class="text-xs text-luxury-charcoal/70 leading-relaxed max-w-xs mx-auto"
+              >
+                We do not sell online. Save your list, visit our physical shop,
+                feel the cloth, and buy only if you love it.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Catalog Section -->
+      <section
+        id="collection"
+        class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+      >
+        <div class="text-center space-y-3 mb-12">
+          <span
+            class="text-[10px] tracking-[0.25em] text-luxury-gold font-bold uppercase block"
+            >Explore Our Stock</span
+          >
+          <h3 class="font-serif text-3xl sm:text-4xl font-bold tracking-wide">
+            Our Clothes Collection
+          </h3>
+          <div class="w-12 h-[2px] bg-luxury-gold mx-auto mt-2"></div>
+          <p
+            class="text-xs sm:text-sm text-luxury-charcoal/60 max-w-lg mx-auto font-light"
+          >
+            Every piece in our shop is selected for high durability and clean
+            look. Check out the designs below, filter styles and budgets, and
+            save favorites to your list!
+          </p>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-8 items-start">
+          <!-- Left Sidebar: Filter Panel -->
+          <aside
+            class="w-full lg:w-64 flex-shrink-0 bg-white border border-luxury-sand/40 p-5 rounded-lg shadow-sm space-y-6"
+          >
+            <div>
+              <h5
+                class="font-serif text-base font-bold tracking-wide mb-3 flex items-center justify-between"
+              >
+                <span>Categories</span>
+                <i class="fa-solid fa-sliders text-xs text-luxury-gold"></i>
+              </h5>
+          <div class="flex flex-col gap-1.5" id="category-filter-group">
+  <button data-category="all" class="category-btn bg-white text-luxury-charcoal border border-luxury-sand/40 px-3 py-2 rounded text-left text-xs font-semibold tracking-wider transition-all flex items-center justify-between">
+    <span>All Products</span>
+    <span class="text-[10px] bg-luxury-sand/30 text-luxury-charcoal/70 px-1.5 py-0.5 rounded font-bold" id="badge-all">0</span>
+  </button>
+
+  <button data-category="tshirts" class="category-btn bg-white text-luxury-charcoal border border-luxury-sand/40 px-3 py-2 rounded text-left text-xs font-semibold tracking-wider transition-all flex items-center justify-between">
+    <span>T-Shirts</span>
+    <span class="text-[10px] bg-luxury-sand/30 text-luxury-charcoal/70 px-1.5 py-0.5 rounded font-bold" id="badge-tshirts">0</span>
+  </button>
+
+  <button data-category="shirts" class="category-btn bg-white text-luxury-charcoal border border-luxury-sand/40 px-3 py-2 rounded text-left text-xs font-semibold tracking-wider transition-all flex items-center justify-between">
+    <span>Casual & Formal Shirts</span>
+    <span class="text-[10px] bg-luxury-sand/30 text-luxury-charcoal/70 px-1.5 py-0.5 rounded font-bold" id="badge-shirts">0</span>
+  </button>
+
+  <button data-category="jeans" class="category-btn bg-white text-luxury-charcoal border border-luxury-sand/40 px-3 py-2 rounded text-left text-xs font-semibold tracking-wider transition-all flex items-center justify-between">
+    <span>Jeans & Pants</span>
+    <span class="text-[10px] bg-luxury-sand/30 text-luxury-charcoal/70 px-1.5 py-0.5 rounded font-bold" id="badge-jeans">0</span>
+  </button>
+
+  <button data-category="winter" class="category-btn bg-white text-luxury-charcoal border border-luxury-sand/40 px-3 py-2 rounded text-left text-xs font-semibold tracking-wider transition-all flex items-center justify-between">
+    <span>Hoodies & Jackets</span>
+    <span class="text-[10px] bg-luxury-sand/30 text-luxury-charcoal/70 px-1.5 py-0.5 rounded font-bold" id="badge-winter">0</span>
+  </button>
+</div>
+            </div>
+
+            <!-- Visit Information card with Quick WhatsApp CTA -->
+            <div
+              class="p-3.5 bg-luxury-cream border border-luxury-sand/50 rounded-lg space-y-3"
+            >
+              <span
+                class="text-[9px] tracking-wider text-luxury-gold font-bold uppercase block"
+                >Customer Help</span
+              >
+              <p class="text-[11px] text-luxury-charcoal/75 leading-relaxed">
+                Have questions about fabric, sizes, or stock before visiting?
+                Direct message us on WhatsApp for quick help!
+              </p>
+              <a
+                href="https://wa.me/919876543210"
+                target="_blank"
+                class="w-full py-2 bg-[#25D366] text-white text-[10px] font-bold tracking-wider uppercase rounded hover:bg-[#20ba5a] transition-colors flex items-center justify-center gap-1.5 shadow-sm"
+              >
+                <i class="fa-brands fa-whatsapp"></i> Chat Now
+              </a>
+            </div>
+          </aside>
+
+          <!-- Right Side: Clothes Grid & Sorting -->
+          <div class="flex-1 w-full space-y-5">
+            <!-- Search Details and Sort Top Bar -->
+            <div
+              class="flex flex-col sm:flex-row gap-3 items-center justify-between bg-white border border-luxury-sand/40 px-5 py-3.5 rounded-lg shadow-sm"
+            >
+              <div class="text-xs text-luxury-charcoal/70" id="results-counter">
+                Showing <span class="font-bold text-luxury-charcoal">0</span> of
+                <span class="font-bold text-luxury-charcoal">0</span> clothing
+                items
+              </div>
+              <div class="flex items-center gap-2.5 w-full sm:w-auto">
+                <label
+                  for="sort-select"
+                  class="text-[10px] uppercase tracking-wider text-luxury-charcoal/60 shrink-0"
+                  >Sort Clothes</label
+                >
+                <select
+                  id="sort-select"
+                  class="w-full sm:w-44 bg-luxury-cream border border-luxury-sand rounded py-1 px-2 text-xs focus:outline-none focus:ring-1 focus:ring-luxury-gold"
+                >
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Main Dynamic Grid -->
+            <div
+              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+              id="catalog-grid"
+            >
+              <!-- Items rendered dynamically by JavaScript Module -->
+            </div>
+
+            <!-- Optimized Load More Button -->
+            <div id="load-more-container" class="mt-12 text-center hidden">
+              <button
+                id="load-more-btn"
+                class="inline-flex items-center justify-center px-8 py-3.5 bg-luxury-charcoal hover:bg-luxury-gold text-luxury-cream hover:text-luxury-charcoal text-xs font-bold tracking-wider uppercase transition-all duration-300 rounded shadow-md hover:-translate-y-0.5"
+              >
+                Show More Designs <i class="fa-solid fa-chevron-down ml-2"></i>
+              </button>
+            </div>
+
+            <!-- No Products Found Message -->
+            <div
+              id="catalog-empty-state"
+              class="hidden text-center py-16 bg-white border border-luxury-sand/30 rounded-lg space-y-3"
+            >
+              <div class="text-luxury-gold text-3xl">
+                <i class="fa-solid fa-shirt"></i>
+              </div>
+              <h4 class="font-serif text-lg font-bold">
+                No Clothes Match Your Search
+              </h4>
+              <p class="text-xs text-luxury-charcoal/60 max-w-xs mx-auto">
+                Try typing something else or reset your categories to find your
+                style.
+              </p>
+              <button
+                id="reset-filters-btn"
+                class="px-4 py-2 bg-luxury-charcoal text-luxury-cream hover:bg-luxury-gold hover:text-luxury-charcoal font-semibold text-[10px] tracking-wider uppercase rounded transition-all"
+              >
+                Reset All Filters
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product Detail Modal -->
+      <div
+        id="product-detail-modal"
+        class="fixed inset-0 z-50 overflow-y-auto hidden"
+        aria-labelledby="modal-title"
+        role="dialog"
+        aria-modal="true"
+      >
+        <div
+          class="flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0"
+        >
+          <!-- Modal Backdrop overlay -->
+          <div
+            id="modal-backdrop"
+            class="fixed inset-0 bg-luxury-charcoal/80 backdrop-blur-sm transition-opacity duration-300"
+          ></div>
+
+          <span
+            class="hidden sm:inline-block sm:align-middle sm:h-screen"
+            aria-hidden="true"
+            >&#8203;</span
+          >
+
+          <!-- Modal Content -->
+          <div
+            class="inline-block align-bottom bg-luxury-cream rounded-lg text-left overflow-hidden shadow-2xl transform transition-all sm:my-8 sm:align-middle sm:max-w-3xl sm:w-full border border-luxury-sand relative"
+          >
+            <!-- Close button -->
+            <button
+              id="modal-close-btn"
+              class="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-white/95 hover:bg-white text-luxury-charcoal hover:text-luxury-gold shadow flex items-center justify-center transition-all focus:outline-none"
+              aria-label="Close"
+            >
+              <i class="fa-solid fa-xmark text-base"></i>
+            </button>
+
+            <div class="grid grid-cols-1 md:grid-cols-2">
+              <!-- Clothing Photo -->
+              <div
+                class="relative h-72 md:h-full min-h-[350px] bg-luxury-charcoal overflow-hidden"
+              >
+                <img
+                  id="modal-product-img"
+                  src=""
+                  alt=""
+                  class="w-full h-full object-cover"
+                />
+                <div
+                  class="absolute bottom-3 left-3 bg-luxury-charcoal/80 text-white backdrop-blur px-2.5 py-1 text-[9px] tracking-wider uppercase rounded border border-luxury-gold/30"
+                >
+                  In-Store Try-On
+                </div>
+              </div>
+
+              <!-- Info details -->
+              <div class="p-6 sm:p-8 space-y-4 flex flex-col justify-between">
+                <div class="space-y-3">
+                  <span
+                    id="modal-product-category"
+                    class="text-[10px] font-bold tracking-wider text-luxury-gold uppercase block"
+                  ></span>
+                  <h4
+                    id="modal-product-title"
+                    class="font-serif text-2xl font-bold tracking-wide"
+                  ></h4>
+                  <div class="w-10 h-[1.5px] bg-luxury-gold"></div>
+
+                  <p
+                    id="modal-product-description"
+                    class="text-xs sm:text-sm text-luxury-charcoal/80 leading-relaxed font-light"
+                  ></p>
+
+                  <!-- Material specifics in simple terms -->
+                  <div
+                    class="grid grid-cols-2 gap-3 py-3 border-y border-luxury-sand/30 text-[11px]"
+                  >
+                    <div>
+                      <span
+                        class="block text-luxury-charcoal/55 uppercase font-semibold mb-0.5"
+                        >Fabric Material</span
+                      >
+                      <span
+                        id="modal-product-fabric"
+                        class="font-medium"
+                      ></span>
+                    </div>
+                    <div>
+                      <span
+                        class="block text-luxury-charcoal/55 uppercase font-semibold mb-0.5"
+                        >Fit Style</span
+                      >
+                      <span
+                        id="modal-product-season"
+                        class="font-medium"
+                      ></span>
+                    </div>
+                    <div>
+                      <span
+                        class="block text-luxury-charcoal/55 uppercase font-semibold mb-0.5"
+                        >Available Sizes</span
+                      >
+                      <span
+                        id="modal-product-colors"
+                        class="font-medium"
+                      ></span>
+                    </div>
+                    <div>
+                      <span
+                        class="block text-luxury-charcoal/55 uppercase font-semibold mb-0.5"
+                        >Wash Care</span
+                      >
+                      <span class="font-medium text-green-700"
+                        >Machine/Hand Washable</span
+                      >
+                    </div>
+                  </div>
+
+                  <!-- Comfort & styling guide -->
+                  <div class="bg-luxury-sand/25 p-3 rounded-lg space-y-1">
+                    <h6
+                      class="text-[10px] font-bold tracking-wider uppercase text-luxury-charcoal/80 flex items-center gap-1.5"
+                    >
+                      <i class="fa-solid fa-thumbs-up text-luxury-gold"></i>
+                      Styling Tip for You
+                    </h6>
+                    <p
+                      id="modal-product-tips"
+                      class="text-[11px] text-luxury-charcoal/75 leading-relaxed italic"
+                    ></p>
+                  </div>
+                </div>
+
+                <!-- WhatsApp Inquiry CTA Tray -->
+                <div class="pt-3 flex flex-col sm:flex-row gap-2">
+                  <a
+                    id="modal-whatsapp-inquiry"
+                    href="#"
+                    target="_blank"
+                    class="w-full px-5 py-2.5 bg-[#25D366] text-white hover:bg-[#20ba5a] transition-all text-xs font-bold tracking-wider uppercase rounded flex items-center justify-center gap-1.5 shadow"
+                  >
+                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                    <span>Inquire on WhatsApp</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quality Promise Section -->
+      <section
+        id="quality-promise"
+        class="bg-luxury-charcoal text-luxury-cream py-16 overflow-hidden relative"
+      >
+        <div
+          class="absolute inset-0 bg-cover bg-center opacity-5 pointer-events-none"
+          style="
+            background-image: url(&quot;https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=2070&auto=format&fit=crop&quot;);
+          "
+        ></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="relative group">
+              <div
+                class="absolute -top-3 -left-3 w-full h-full border border-luxury-gold/30 rounded transform transition-transform duration-500 group-hover:translate-x-1 group-hover:translate-y-1"
+              ></div>
+              <img
+                src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=2000&auto=format&fit=crop"
+                alt="Real Premium Soft Denim Jeans"
+                class="rounded shadow-xl relative z-10 w-full object-cover h-[350px]"
+                onerror="
+                  this.src =
+                    'https://placehold.co/800x1000/1A1A1A/D4AF37?text=Premium+Jeans'
+                "
+              />
+              <div
+                class="absolute bottom-4 right-4 z-20 bg-luxury-gold text-luxury-charcoal py-3 px-4 rounded shadow-md"
+              >
+                <p class="font-serif text-sm italic">
+                  "Pure color. No shrinking. Long life."
+                </p>
+              </div>
+            </div>
+
+            <div class="space-y-5">
+              <span
+                class="text-[10px] tracking-[0.25em] text-luxury-gold font-bold uppercase block"
+                >Why Choose Alex Mens Wear?</span
+              >
+              <h3
+                class="font-serif text-3xl font-bold tracking-normal text-luxury-cream leading-tight"
+              >
+                Strong Stitching & Real Fabric, <br /><span
+                  class="text-luxury-gold italic font-normal"
+                  >No Cheap Plastics.</span
+                >
+              </h3>
+              <div class="w-12 h-[2px] bg-luxury-gold"></div>
+
+              <p
+                class="text-luxury-cream/80 text-sm leading-relaxed font-light"
+              >
+                Buying clothes online is often frustrating because fabrics
+                arrive thin, sizes run small, or colors wash out on the first
+                day. At ALEX MENS WEAR, we only make premium clothes from top-grade mill
+                cotton, natural linen, and stretch denim. Everything is crafted
+                in local textile units with double-stitching details so you get
+                pure comfort and longevity.
+              </p>
+
+              <div class="space-y-3">
+                <div class="flex items-start gap-3.5">
+                  <div
+                    class="w-7 h-7 rounded-full bg-luxury-gold/10 text-luxury-gold flex items-center justify-center shrink-0 mt-0.5"
+                  >
+                    <i class="fa-solid fa-shield text-xs"></i>
+                  </div>
+                  <div>
+                    <h5
+                      class="font-serif text-sm font-semibold text-luxury-cream"
+                    >
+                      Color Guarantee
+                    </h5>
+                    <p class="text-xs text-luxury-cream/70 mt-0.5">
+                      We pre-wash our fabrics so they never leak heavy color or
+                      shrink during regular home wash cycles.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3.5">
+                  <div
+                    class="w-7 h-7 rounded-full bg-luxury-gold/10 text-luxury-gold flex items-center justify-center shrink-0 mt-0.5"
+                  >
+                    <i class="fa-solid fa-leaf text-xs"></i>
+                  </div>
+                  <div>
+                    <h5
+                      class="font-serif text-sm font-semibold text-luxury-cream"
+                    >
+                      Breathable Cotton Blend
+                    </h5>
+                    <p class="text-xs text-luxury-cream/70 mt-0.5">
+                      Designed specifically for warm temperatures, keeping you
+                      completely cool and dry throughout the day.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Instagram Highlights Banner -->
+      <section class="bg-luxury-cream border-t border-luxury-sand/30 py-16">
+        <div
+          class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6"
+        >
+          <div
+            class="inline-flex items-center justify-center w-14 h-14 bg-[#ee2a7b]/10 rounded-full text-[#ee2a7b]"
+          >
+            <i class="fa-brands fa-instagram text-3xl"></i>
+          </div>
+          <div class="space-y-2">
+            <span
+              class="text-[10px] tracking-[0.25em] text-[#ee2a7b] font-bold uppercase block"
+              >Follow Us on Instagram</span
+            >
+            <h3 class="font-serif text-3xl font-bold text-luxury-charcoal">
+              See Our Daily Outfits
+            </h3>
+            <div class="w-12 h-[2px] bg-luxury-gold mx-auto mt-2"></div>
+          </div>
+          <p
+            class="text-xs sm:text-sm text-luxury-charcoal/70 max-w-md mx-auto font-light leading-relaxed"
+          >
+            We post daily photos of our fresh shirt arrivals, new wash jeans,
+            and stylish customer try-ons. Give us a follow to keep up with the
+            trends in Indiranagar!
+          </p>
+          <div>
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              class="inline-flex items-center gap-2 px-6 py-3 bg-luxury-charcoal hover:bg-luxury-gold hover:text-luxury-charcoal text-white text-xs font-bold tracking-wider uppercase rounded transition-all shadow-md"
+            >
+              <i class="fa-brands fa-instagram text-base"></i> Follow
+              @alexmenswear.indiranagar
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Store Locator Section with Live Interactive Google Map Pin -->
+      <section
+        id="store-locator"
+        class="bg-luxury-charcoal text-luxury-cream py-16 border-t border-luxury-gold/15"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <!-- Contact info & Hours -->
+            <div class="space-y-6">
+              <span
+                class="text-[10px] tracking-[0.25em] text-luxury-gold font-bold uppercase block"
+                >Come To Indiranagar</span
+              >
+              <h3 class="font-serif text-3xl font-bold tracking-wide">
+                Our Bengaluru Flagship Shop
+              </h3>
+              <div class="w-12 h-[2px] bg-luxury-gold"></div>
+
+              <p
+                class="text-luxury-cream/80 text-xs sm:text-sm leading-relaxed font-light"
+              >
+                We are located on the main high street of Indiranagar,
+                Bengaluru. We have a spacious, air-conditioned showroom with
+                large changing rooms where you can try on all these clothes. Our
+                staff will be happy to assist you in selecting your perfect
+                size.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-xs pt-2">
+                <!-- Shop Location -->
+                <div class="space-y-2">
+                  <h6
+                    class="font-bold tracking-wider uppercase text-luxury-gold flex items-center gap-1.5"
+                  >
+                    <i class="fa-solid fa-location-dot"></i>
+                    Shop Address
+                  </h6>
+                  <p class="text-luxury-cream/80 leading-relaxed font-light">
+                    100 Feet Road, Indiranagar,<br />
+                    Opposite Metro Pillar 125,<br />
+                    Bengaluru, Karnataka - 560038
+                  </p>
+                  <button
+                    id="copy-address-btn"
+                    class="text-[10px] text-luxury-gold underline hover:text-white flex items-center gap-1 transition-colors"
+                  >
+                    <i class="fa-regular fa-copy"></i> Copy Address to Clipboard
+                  </button>
+                </div>
+
+                <!-- Opening times -->
+                <div class="space-y-2">
+                  <h6
+                    class="font-bold tracking-wider uppercase text-luxury-gold flex items-center gap-1.5"
+                  >
+                    <i class="fa-solid fa-clock"></i>
+                    Open Timings
+                  </h6>
+                  <div class="space-y-1 text-luxury-cream/80 font-light">
+                    <div
+                      class="flex justify-between border-b border-luxury-cream/10 pb-1"
+                    >
+                      <span>Mon - Sat</span>
+                      <span>10:30 AM - 09:00 PM</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span>Sunday</span>
+                      <span>11:30 AM - 08:30 PM</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Direct Help Trays (WhatsApp & Phone) -->
+              <div
+                class="pt-4 border-t border-luxury-cream/10 flex flex-col sm:flex-row gap-4"
+              >
+                <a
+                  href="https://wa.me/919876543210"
+                  target="_blank"
+                  class="flex items-center gap-2.5 hover:text-[#25D366] transition-colors"
+                >
+                  <div
+                    class="w-8 h-8 rounded-full bg-[#25D366]/10 text-[#25D366] flex items-center justify-center text-sm"
+                  >
+                    <i class="fa-brands fa-whatsapp"></i>
+                  </div>
+                  <div>
+                    <span
+                      class="block text-[9px] uppercase tracking-wider text-luxury-cream/50"
+                      >WhatsApp Connect</span
+                    >
+                    <span class="text-xs font-semibold">+91 98765 43210</span>
+                  </div>
+                </a>
+                <div class="flex items-center gap-2.5">
+                  <div
+                    class="w-8 h-8 rounded-full bg-luxury-cream/5 text-luxury-gold flex items-center justify-center text-xs"
+                  >
+                    <i class="fa-solid fa-phone"></i>
+                  </div>
+                  <div>
+                    <span
+                      class="block text-[9px] uppercase tracking-wider text-luxury-cream/50"
+                      >Shop Helpline</span
+                    >
+                    <span class="text-xs font-semibold">+91 98765 43210</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Embedded Google Maps Pin with Premium border styling -->
+            <div
+              class="w-full rounded-xl overflow-hidden shadow-2xl h-[400px] border-4 border-luxury-gold/20 relative"
+            >
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.9276251268574!2d77.6405786!3d12.9764104!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae16a6bb7c2a7f%3A0x8e8bae8079bf27f8!2s100%20Feet%20Rd%2C%20Hal%202nd%20Stage%2C%20Indiranagar%2C%20Bengaluru%2C%20Karnataka%20560038!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
+                width="100%"
+                height="100%"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                class="absolute inset-0"
+              >
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Premium Footer -->
+    <footer
+      class="bg-luxury-charcoal text-luxury-cream border-t border-luxury-sand/10"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <!-- Brand -->
+        <div class="text-center space-y-4">
+          <h2 class="font-serif text-3xl font-bold tracking-[0.2em]">
+            ALEX MENS WEAR
+          </h2>
+
+          <p
+            class="text-sm text-luxury-cream/60 max-w-md mx-auto leading-relaxed font-light"
+          >
+            Premium everyday casual wear crafted for comfort, durability, and
+            timeless style.
+          </p>
+        </div>
+
+        <!-- Bottom -->
+        <div
+          class="mt-10 pt-5 border-t border-luxury-sand/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] uppercase tracking-wider text-luxury-cream/40"
+        >
+          <p>© 2026 Alex Mens Wear. All Rights Reserved.</p>
+          <div class="flex gap-5">
+            <a href="#" class="hover:text-luxury-gold transition-colors">Privacy</a>
+            <a href="#" class="hover:text-luxury-gold transition-colors">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- MODULE 4: JAVASCRIPT PROGRAM ENGINE BLOCK   -->
+    <!-- ========================================== -->
+
+    <script src="data/products.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
